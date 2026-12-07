@@ -10,8 +10,6 @@ It implements role-based authorization for **Admin, Seller, and Customer** users
 
 This backend is part of a full-stack E-Commerce application built using React.js and Spring Boot.
 
-## 🔗 Related Projects & Live Demo
-
 - **Frontend Repository:** <a href="https://github.com/priyanshoe/e-commerce" target="_blank" rel="noopener noreferrer">E-Commerce Frontend</a>
 - **Live Application:** <a href="https://e-commerce-five-mu-41.vercel.app/" target="_blank" rel="noopener noreferrer">QuickCart – Live Demo</a>
 
@@ -324,7 +322,9 @@ It demonstrates practical knowledge of **Core Java, Spring Boot, Spring Security
 ## 👨‍💻 Developer
 
 **Priyanshu Rahate**
+    Full Stack Java Developer
 
-- GitHub: https://github.com/priyanshoe
-- LinkedIn: https://www.linkedin.com/in/im-priyanshu-rahate/
+- **GitHub:** [@priyanshoe](https://github.com/priyanshoe)
+- **LinkedIn:** [im-priyanshu-rahate](https://www.linkedin.com/in/im-priyanshu-rahate/)
+- **Portfolio:** [Priyanshu Rahate](https://priyanshoe.vercel.app/)
 
